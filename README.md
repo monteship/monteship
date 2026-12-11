@@ -27,6 +27,9 @@
 
 ## Experience
 
+### Backend Developer | Similarweb | Ukraine
+#### March 2026 - Present
+
 ### Python Developer | OnlineMinds.io | Denmark, Copenhagen
 #### February 2023 - Present
 #### Responsibilities:
@@ -63,11 +66,6 @@ Developed and implemented solutions that significantly increased processing spee
 - Automated exports
 #### Used technology:
 - Scrapy, MariaDB, RabbitMQ, Airflow, Superset, Grafana, InfluxDB
-
----
-
-## Side Projects
-- **[No Peace on Earth](https://github.com/monteship/No-Peace-on-Earth-EU5-Mod)**: a Europa Universalis V mod set in the world of Trench Crusade, in early development. Collaborators for lore, scripting, art and playtesting are welcome.
 
 ---
 
