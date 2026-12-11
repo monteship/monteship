@@ -31,9 +31,6 @@
 #### March 2026 - Present
 - E-commerce & Digital Integration
 
-### Data Engineer | Clear Report | Ukraine, Kyiv
-#### June 2025 - March 2026
-
 ### Python Developer | UData | Ukraine
 #### April 2024 - March 2026
 #### Responsibilities:
