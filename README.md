@@ -7,65 +7,69 @@
 ---
 
 ## Summary
-- A collaborative mindset encourages teamwork in building the scraping infrastructure on Scrapy, actively contributing to its development and improvement. Commitment to continuous learning and professional growth, staying abreast of the latest web scraping technologies and methodologies.
-- Committed to delivering tangible results with a strong work ethic, attention to detail, and exceptional problem-solving skills. Proactively seek professional development opportunities to ensure proficiency in a constantly evolving field.
-- Experienced professional with expertise in web scraping and Python development, with a focus on building efficient spiders using Scrapy. Proficient in regex, CSS, HTML, and JMESPATH, enabling accurate data extraction from diverse web sources. Skilled in understanding and reverse engineering APIs for scraping purposes to enhance data retrieval capabilities.
-- Experience of SQL for proficient data handling and storage.
-- Expertise in using web drivers such as Playwright and Selenium to navigate complex, JavaScript-heavy websites and ensure comprehensive data extraction.
+- Python developer focused on web scraping and data pipelines: from building spiders and reverse engineering APIs to cleaning, normalizing and exporting the data.
+- Built and maintained large scraping systems on Scrapy, including more than 2,500 spiders for one of Europe's leading rental aggregators.
+- Comfortable with JavaScript-heavy and bot-protected sites, using Playwright and Selenium, regex, CSS selectors, HTML parsing and JMESPath.
+- Experienced with SQL and NoSQL storage, and with scheduling, monitoring and visualizing data flows (Airflow, Grafana, Superset).
+- Enjoy working in a team, care about data accuracy, and keep learning new tools as the field changes.
 
 ---
 
 ## Skills
-- **Languages**: Python, JavaScript(basic), C(basic)
-- **Frontend Technologies**: HTML, CSS, Jinja2, Angular(basic), React(basic)
-- **Backend Technologies**: Flask, FastAPI, Django(basic)
-- **Scrapyng Technologies**: Scrapy, Crawlee, BeautifulSoup, Parcel, Playwright, Selenium
-- **Databases**: SQL, NOSQL
-- **Tools & Platforms**: Git, Docker, Nginx, Google Cloud Platform, Regex, AWS, AirFlow, Grafana
+- **Languages**: Python, JavaScript (basic), C (basic)
+- **Frontend Technologies**: HTML, CSS, Jinja2, Angular (basic), React (basic)
+- **Backend Technologies**: Flask, FastAPI, Django (basic)
+- **Scraping Technologies**: Scrapy, Crawlee, BeautifulSoup, Parsel, Playwright, Selenium
+- **Databases**: SQL (MariaDB), NoSQL (MongoDB), InfluxDB
+- **Tools & Platforms**: Git, Docker, Nginx, Google Cloud Platform, AWS, Airflow, RabbitMQ, Grafana, Superset
 
 ---
 
 ## Experience
 
-### Python Developer | OnlineMinds.io | Denmark, Copenhagen
-#### February 2023 - Present
-#### Responsibilities:
-- Played a substantial role in developing web scraping architecture.
-- Created more than 2500 spiders for one of leading European rental aggregator.
-- Engineered validation and extraction methods to ensure data accuracy and reliability
-- Support and updates for written spiders
-#### Used technology:
-- Scrapy, Playwright, JS, Git, SQL
+### Data Engineer & Backend Developer | Similarweb | Remote
+#### March 2026 - Present
+- E-commerce & Digital Integration
 
 ### Python Developer | UData | Ukraine
-#### April 2024 - Present
+#### April 2024 - March 2026
 #### Responsibilities:
 - Developed a robust backend for an event management company, handling bookings from a variety of sources, including email parsing and APIs.
-  (FastApi, MongoDB, React, Google API) 
-- Developed parsing solution for collecting real-time apartment availability data across a specific region for a prominent booking aggregator. 
+  (FastAPI, MongoDB, React, Google API)
+- Developed a parsing solution that collects real-time apartment availability data across a region for a prominent booking aggregator.
   The system automates the extraction of listing details, including apartment availability, pricing, and other relevant attributes.
   (Scrapy, MongoDB)
-- Developed a comprehensive parsing solution to collect and aggregate surgical case images from multiple sources, 
-  with advanced post-processing for image quality enhancement and extraction of additional metadata (e.g., patient details, surgical procedure type, and outcome). 
+- Developed a comprehensive parsing solution to collect and aggregate surgical case images from multiple sources,
+  with advanced post-processing for image quality enhancement and extraction of additional metadata (e.g., patient details, surgical procedure type, and outcome).
   This solution automates data collection and processing pipelines, ensuring accuracy and efficiency in handling large volumes of medical images and associated information for further analysis or reporting.
   (Scrapy, AWS S3)
 #### Used technology:
-- Scrapy, AWS Amplify, FastAPI, Flask, Docker, MongoDB, SQL, InfluxDB, AirFlow
+- Scrapy, AWS Amplify, FastAPI, Flask, Docker, MongoDB, SQL, InfluxDB, Airflow
 
 ### Data Engineer | Retail-Shake | France
-#### June 2024 - Present
-Updated and maintained a marketing project for the French market, focusing on optimizing performance and enhancing. 
-Developed and implemented various solutions to significantly increase processing speed and counteract bot activity. 
+#### May 2024 - March 2026
+Updated and maintained a marketing project for the French market, focusing on performance and reliability.
+Developed and implemented solutions that significantly increased processing speed and counteracted bot activity.
 - Web Scraping
-- Filtration & Normalization 
-- Reverse Engineering ( anti-bot protection, MITM, decompilation )
-- Data Visualization & Processing 
-- Automatic exports
+- Filtration & Normalization
+- Reverse Engineering (anti-bot protection, MITM, decompilation)
+- Data Visualization & Processing
+- Automated exports
 #### Used technology:
 - Scrapy, MariaDB, RabbitMQ, Airflow, Superset, Grafana, InfluxDB
 
- 
+### Python Developer | OnlineMinds.io | Denmark, Copenhagen
+#### March 2023 - December 2024
+#### Responsibilities:
+- Played a substantial role in developing the web scraping architecture.
+- Created more than 2,500 spiders for one of the leading European rental aggregators.
+- Engineered validation and extraction methods to ensure data accuracy and reliability.
+- Supported and updated existing spiders.
+#### Used technology:
+- Scrapy, Playwright, JS, Git, SQL
+
 ---
+
 ## Languages
 - Ukrainian (Fluent)
 - English (Upper-Intermediate)
@@ -77,6 +81,7 @@ Developed and implemented various solutions to significantly increase processing
 - **Email**: monteship@gmail.com
 - **LinkedIn**: [linkedin.com/in/misha-ship](https://www.linkedin.com/in/misha-ship-383329204/)
 - **Google Skill Boost**: [cloudskillsboost.google/monteship](https://www.cloudskillsboost.google/public_profiles/2c8d1dd0-34af-4168-855d-1da8ac643156)
+
 ---
 
 ## References
