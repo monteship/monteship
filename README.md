@@ -34,16 +34,6 @@
 ### Data Engineer | Clear Report | Ukraine, Kyiv
 #### June 2025 - March 2026
 
-### Python Developer | OnlineMinds.io | Denmark, Copenhagen
-#### March 2023 - December 2024
-#### Responsibilities:
-- Played a substantial role in developing the web scraping architecture.
-- Created more than 2,500 spiders for one of the leading European rental aggregators.
-- Engineered validation and extraction methods to ensure data accuracy and reliability.
-- Supported and updated existing spiders.
-#### Used technology:
-- Scrapy, Playwright, JS, Git, SQL
-
 ### Python Developer | UData | Ukraine
 #### April 2024 - March 2026
 #### Responsibilities:
@@ -70,6 +60,16 @@ Developed and implemented solutions that significantly increased processing spee
 - Automated exports
 #### Used technology:
 - Scrapy, MariaDB, RabbitMQ, Airflow, Superset, Grafana, InfluxDB
+
+### Python Developer | OnlineMinds.io | Denmark, Copenhagen
+#### March 2023 - December 2024
+#### Responsibilities:
+- Played a substantial role in developing the web scraping architecture.
+- Created more than 2,500 spiders for one of the leading European rental aggregators.
+- Engineered validation and extraction methods to ensure data accuracy and reliability.
+- Supported and updated existing spiders.
+#### Used technology:
+- Scrapy, Playwright, JS, Git, SQL
 
 ---
 
