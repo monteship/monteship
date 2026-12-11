@@ -27,11 +27,15 @@
 
 ## Experience
 
-### Backend Developer | Similarweb | Ukraine
+### Data Engineer & Backend Developer | Similarweb | Remote
 #### March 2026 - Present
+- E-commerce & Digital Integration
+
+### Data Engineer | Clear Report | Ukraine, Kyiv
+#### June 2025 - March 2026
 
 ### Python Developer | OnlineMinds.io | Denmark, Copenhagen
-#### February 2023 - Present
+#### March 2023 - December 2024
 #### Responsibilities:
 - Played a substantial role in developing the web scraping architecture.
 - Created more than 2,500 spiders for one of the leading European rental aggregators.
@@ -41,7 +45,7 @@
 - Scrapy, Playwright, JS, Git, SQL
 
 ### Python Developer | UData | Ukraine
-#### April 2024 - Present
+#### April 2024 - March 2026
 #### Responsibilities:
 - Developed a robust backend for an event management company, handling bookings from a variety of sources, including email parsing and APIs.
   (FastAPI, MongoDB, React, Google API)
@@ -56,7 +60,7 @@
 - Scrapy, AWS Amplify, FastAPI, Flask, Docker, MongoDB, SQL, InfluxDB, Airflow
 
 ### Data Engineer | Retail-Shake | France
-#### June 2024 - Present
+#### May 2024 - March 2026
 Updated and maintained a marketing project for the French market, focusing on performance and reliability.
 Developed and implemented solutions that significantly increased processing speed and counteracted bot activity.
 - Web Scraping
